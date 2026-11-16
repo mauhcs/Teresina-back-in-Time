@@ -1,88 +1,106 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Foro de Teresina — Semana 46 do Ano</title>
+    <title>Foro de Teresina — Semana 47 do Ano</title>
     <link>https://www.spreaker.com/show/foro-de-teresina</link>
     <language>pt</language>
-    <description>Reordenação pessoal e não oficial do acervo do podcast Foro de Teresina: todo episódio histórico originalmente publicado na semana 46 do calendário ISO, do ano mais antigo para o mais recente. O áudio é transmitido a partir da hospedagem original da publicadora; nada é hospedado novamente aqui.</description>
+    <description>Reordenação pessoal e não oficial do acervo do podcast Foro de Teresina: todo episódio histórico originalmente publicado na semana 47 do calendário ISO, do ano mais antigo para o mais recente. O áudio é transmitido a partir da hospedagem original da publicadora; nada é hospedado novamente aqui.</description>
     <itunes:author>piauí</itunes:author>
     <itunes:image href="https://megaphone.imgix.net/podcasts/03b80a24-71dc-11ee-9304-278056d646af/image/a549074bc5d7f5ccfde8fec8e212be43.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
     <itunes:explicit>false</itunes:explicit>
     <image>
       <url>https://megaphone.imgix.net/podcasts/03b80a24-71dc-11ee-9304-278056d646af/image/a549074bc5d7f5ccfde8fec8e212be43.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
-      <title>Foro de Teresina — Semana 46 do Ano</title>
+      <title>Foro de Teresina — Semana 47 do Ano</title>
       <link>https://www.spreaker.com/show/foro-de-teresina</link>
     </image>
     <item>
-      <title>#27: Bolsonaro cai no mundo real, a oposição junta os cacos e Doria recruta no governo Temer</title>
-      <pubDate>Thu, 15 Nov 2018 19:21:00 +0000</pubDate>
-      <description>Data original 15-11-2018.</description>
-      <guid isPermaLink="false">c1b10cc791f84bfaa9b817975ccb237d</guid>
-      <enclosure url="https://traffic.megaphone.fm/NPP7680697048.mp3?updated=1713209126" type="audio/mpeg" length="0" />
-      <itunes:duration>00:46:15</itunes:duration>
+      <title>#28: A crise da democracia, lobistas no governo, e o Twitter como Diário Oficial</title>
+      <pubDate>Thu, 22 Nov 2018 18:34:00 +0000</pubDate>
+      <description>Data original 22-11-2018.</description>
+      <guid isPermaLink="false">474d13e6fad64dd69dd5159fab1a41a6</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP1432564824.mp3?updated=1713208825" type="audio/mpeg" length="0" />
+      <itunes:duration>00:47:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>#77: Lula solto, crise na Bolívia e o novo partido de Bolsonaro</title>
-      <pubDate>Thu, 14 Nov 2019 19:45:00 +0000</pubDate>
-      <description>Data original 14-11-2019.</description>
-      <guid isPermaLink="false">b3caac99-a03e-4e99-8cd1-bd3b6f521acf</guid>
-      <enclosure url="https://traffic.megaphone.fm/NPP1371605447.mp3?updated=1712695817" type="audio/mpeg" length="0" />
-      <itunes:duration>00:57:27</itunes:duration>
+      <title>#78: Desmatamento em alta, a taxação dos desempregados e o vandalismo na Câmara</title>
+      <pubDate>Thu, 21 Nov 2019 19:45:00 +0000</pubDate>
+      <description>Data original 21-11-2019.</description>
+      <guid isPermaLink="false">3fe94771-50b0-42b5-ab14-125000e0f884</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP2889537055.mp3?updated=1712695756" type="audio/mpeg" length="0" />
+      <itunes:duration>00:58:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>#126: Saliva e pólvora contra a vacina</title>
-      <pubDate>Fri, 13 Nov 2020 14:11:00 +0000</pubDate>
-      <description>Data original 13-11-2020.</description>
-      <guid isPermaLink="false">5284ae7c-fa87-44bb-a414-e878f9025259</guid>
-      <enclosure url="https://traffic.megaphone.fm/NPP5298559201.mp3?updated=1712607326" type="audio/mpeg" length="0" />
-      <itunes:duration>01:03:20</itunes:duration>
+      <title>Foro ao vivo no 1º turno: o saldo da eleição</title>
+      <pubDate>Mon, 16 Nov 2020 12:57:00 +0000</pubDate>
+      <description>Data original 16-11-2020.</description>
+      <guid isPermaLink="false">a95d614b-f003-4974-8242-69a392996220</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP5836794104.mp3?updated=1712607146" type="audio/mpeg" length="0" />
+      <itunes:duration>00:14:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Convite: Foro ao vivo no 1º turno</title>
-      <pubDate>Sat, 14 Nov 2020 11:00:00 +0000</pubDate>
-      <description>Data original 14-11-2020.</description>
-      <guid isPermaLink="false">4d8c0066-08df-4953-94dc-fab454ee3a95</guid>
-      <enclosure url="https://traffic.megaphone.fm/NPP2477724135.mp3?updated=1698090616" type="audio/mpeg" length="0" />
-      <itunes:duration>00:02:07</itunes:duration>
+      <title>Luz no fim da quarentena #57: sobra eficácia, faltam vacinas</title>
+      <pubDate>Wed, 18 Nov 2020 23:43:14 +0000</pubDate>
+      <description>Data original 18-11-2020.</description>
+      <guid isPermaLink="false">4149024a-7840-4933-80bf-ffb3a245b155</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP7742519624.mp3?updated=1698090614" type="audio/mpeg" length="0" />
+      <itunes:duration>00:14:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>#177: Lula ocupa vácuo deixado por Bolsonaro</title>
-      <pubDate>Fri, 19 Nov 2021 13:50:00 +0000</pubDate>
-      <description>Data original 19-11-2021.</description>
-      <guid isPermaLink="false">11ae7e63-c0e8-4c8a-adb5-944619065d9e</guid>
-      <enclosure url="https://traffic.megaphone.fm/NPP2265567672.mp3?updated=1712343434" type="audio/mpeg" length="0" />
-      <itunes:duration>00:59:31</itunes:duration>
+      <title>Praia dos Ossos: episódios bônus exclusivos para assinantes da piauí</title>
+      <pubDate>Fri, 20 Nov 2020 12:00:00 +0000</pubDate>
+      <description>Data original 20-11-2020.</description>
+      <guid isPermaLink="false">057a7c5f-b524-459c-9d34-1381b47e1d14</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP5689579512.mp3?updated=1698090612" type="audio/mpeg" length="0" />
+      <itunes:duration>00:00:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>EP.06 - Vai se Qatar | O Sequestro da Amarelinha</title>
-      <pubDate>Wed, 16 Nov 2022 04:00:00 +0000</pubDate>
-      <description>Data original 16-11-2022.</description>
-      <guid isPermaLink="false">32f1ce8a-dba8-4bfd-9be1-09ffcbe9a732</guid>
-      <enclosure url="https://traffic.megaphone.fm/NPP8719158948.mp3?updated=1698090504" type="audio/mpeg" length="0" />
-      <itunes:duration>00:59:35</itunes:duration>
+      <title>#127: Maré alta contra Bolsonaro</title>
+      <pubDate>Fri, 20 Nov 2020 13:47:00 +0000</pubDate>
+      <description>Data original 20-11-2020.</description>
+      <guid isPermaLink="false">8ca66903-41b4-4bb7-88bf-a4de5e2c2cb0</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP1819358728.mp3?updated=1712607072" type="audio/mpeg" length="0" />
+      <itunes:duration>01:01:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>#227: Dois presidentes, nenhum governo</title>
-      <pubDate>Fri, 18 Nov 2022 13:47:27 +0000</pubDate>
-      <description>Data original 18-11-2022.</description>
-      <guid isPermaLink="false">5ca1bd03-84ba-4369-b611-118b30301c0d</guid>
-      <enclosure url="https://traffic.megaphone.fm/NPP1049498668.mp3?updated=1698090503" type="audio/mpeg" length="0" />
-      <itunes:duration>01:01:06</itunes:duration>
+      <title>Ep.01 - Os Diamantes do Maracanã | O Sequestro da Amarelinha</title>
+      <pubDate>Mon, 22 Nov 2021 09:00:00 +0000</pubDate>
+      <description>Data original 22-11-2021.</description>
+      <guid isPermaLink="false">9edc90f1-eb50-4cda-8847-3b3f6f56bef7</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP2743970804.mp3?updated=1698090555" type="audio/mpeg" length="0" />
+      <itunes:duration>00:59:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title> Bombas em Brasília, execução em São Paulo e o país do 6 x 1</title>
-      <pubDate>Fri, 15 Nov 2024 12:38:00 +0000</pubDate>
-      <description>Data original 15-11-2024.</description>
-      <guid isPermaLink="false">7bd31b30-a34e-11ef-9bdf-4b444af6fbfc</guid>
-      <enclosure url="https://traffic.megaphone.fm/EDITORAALVINEGRALTDAREVISTAPIAU3133837646.mp3?updated=1731676244" type="audio/mpeg" length="0" />
-      <itunes:duration>01:03:42</itunes:duration>
+      <title>#178: Bolsonaro x Moro na segunda via; PSDB na quarta</title>
+      <pubDate>Fri, 26 Nov 2021 13:50:00 +0000</pubDate>
+      <description>Data original 26-11-2021.</description>
+      <guid isPermaLink="false">157f643f-8ce7-4270-bf23-51848178c1a5</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP2994200144.mp3?updated=1712343385" type="audio/mpeg" length="0" />
+      <itunes:duration>00:54:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#228: Truco! 6! 9! ZapXandão!</title>
+      <pubDate>Fri, 25 Nov 2022 13:47:00 +0000</pubDate>
+      <description>Data original 25-11-2022.</description>
+      <guid isPermaLink="false">398a3e6d-ef2b-43ff-9429-ae10f52a61c7</guid>
+      <enclosure url="https://traffic.megaphone.fm/NPP8334520483.mp3?updated=1712261544" type="audio/mpeg" length="0" />
+      <itunes:duration>00:58:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>O golpe e a diplomacia</title>
+      <pubDate>Fri, 22 Nov 2024 12:57:00 +0000</pubDate>
+      <description>Data original 22-11-2024.</description>
+      <guid isPermaLink="false">67c4997e-a8d1-11ef-81f8-6ffc7cb09927</guid>
+      <enclosure url="https://traffic.megaphone.fm/EDITORAALVINEGRALTDAREVISTAPIAU8701016153.mp3?updated=1732281677" type="audio/mpeg" length="0" />
+      <itunes:duration>01:06:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
